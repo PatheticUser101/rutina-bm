@@ -7,7 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Rutina BM">
-<meta name="theme-color" content="#150707">
+<meta name="theme-color" content="#0b0909">
 <title>Rutina BM</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
@@ -160,33 +160,29 @@ details.card summary{font-size:15px}
 details.card p,details.card li{font-size:14px}
 
 
-/* ---- Paleta "rosa ceniza y sangre" (foto del usuario) ---- */
-:root{--bg:#150707;--card:rgba(37,22,21,.84);--card2:#342927;--line:rgba(176,80,72,.35);--tx:#efdbcd;--mu:#c9948c;--ac:#b13229;--acs:rgba(190,108,100,.22);--ok:#ddada3;--oks:rgba(221,173,163,.16);--warn:#e8a07a;--warns:rgba(190,108,100,.16);--bad:#b13229;--on:#fff}
-@media (prefers-color-scheme: light){:root{--bg:#150707;--card:rgba(37,22,21,.84);--card2:#342927;--line:rgba(176,80,72,.35);--tx:#efdbcd;--mu:#c9948c;--ac:#b13229;--acs:rgba(190,108,100,.22);--ok:#ddada3;--oks:rgba(221,173,163,.16);--warn:#e8a07a;--warns:rgba(190,108,100,.16);--bad:#b13229;--on:#fff}}
-html{color-scheme:dark;background:#150707}
-body{background-color:#150707;background-image:
- radial-gradient(28% 18% at 85% 4%,rgba(239,219,205,.35),transparent 70%),
- repeating-linear-gradient(115deg,rgba(21,7,7,0) 0 46px,rgba(21,7,7,.18) 46px 49px,rgba(21,7,7,0) 49px 120px),
- radial-gradient(55% 35% at 70% 55%,rgba(177,50,41,.45),transparent 70%),
- radial-gradient(40% 25% at 90% 75%,rgba(240,120,40,.18),transparent 70%),
- linear-gradient(165deg,#a87a73 0%,#6e5452 26%,#523e3d 48%,#251615 72%,#150707 100%);
- background-attachment:fixed;background-repeat:no-repeat}
-.card,.ex,.week div{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.week div{background:rgba(37,22,21,.7)}
+/* ---- Fondo = la silueta del dibujo (negro, gris, rojo, naranja, blanco) ---- */
+:root{--bg:#0b0909;--card:rgba(12,10,10,.64);--card2:rgba(70,63,61,.5);--line:rgba(255,255,255,.14);--tx:#f5f2f1;--mu:#b9b1ae;--ac:#d0241c;--acs:rgba(208,36,28,.22);--ok:#ff8a4c;--oks:rgba(232,112,42,.18);--warn:#ffb070;--warns:rgba(232,112,42,.15);--bad:#d0241c;--on:#fff}
+@media (prefers-color-scheme: light){:root{--bg:#0b0909;--card:rgba(12,10,10,.64);--card2:rgba(70,63,61,.5);--line:rgba(255,255,255,.14);--tx:#f5f2f1;--mu:#b9b1ae;--ac:#d0241c;--acs:rgba(208,36,28,.22);--ok:#ff8a4c;--oks:rgba(232,112,42,.18);--warn:#ffb070;--warns:rgba(232,112,42,.15);--bad:#d0241c;--on:#fff}}
+html{color-scheme:dark;background:#0b0909}
+body{background:transparent!important}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-color:#0b0909;background-image:linear-gradient(180deg,rgba(8,6,6,.25),rgba(8,6,6,.35) 45%,rgba(8,6,6,.55)),url("fondo-movil.jpg");background-size:cover,cover;background-position:center,center 40%;background-repeat:no-repeat}
+@media (min-aspect-ratio: 3/4){body::before{background-image:linear-gradient(180deg,rgba(8,6,6,.35),rgba(8,6,6,.6)),url("fondo-pc.jpg");background-position:center,center 30%}}
+.card,.ex,.week div{backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.week div{background:rgba(14,12,12,.62)}
 .week .td{background:var(--ac);border-color:var(--ac);color:#fff}.week .td b{color:#fff}
-.week .tr{border-color:#be6c64}
+.week .tr{border-color:rgba(255,255,255,.35)}
 .week .dn b::after{color:var(--ok)}
-.set.done .chk{background:#be6c64;border-color:#be6c64;color:#fff}
-.ex.alldone{border-color:#be6c64}
+.set.done .chk{background:#e8702a;border-color:#e8702a;color:#fff}
+.ex.alldone{border-color:#e8702a}
 .rec b,.goal{color:var(--tx)}
-.chip.ac{color:#ddada3}
-.bar>i{background:linear-gradient(90deg,#703230,#b13229 55%,#be6c64)}
-.avatar{width:60px;height:60px;border-radius:50%;border:2px solid #ddada3;object-fit:cover;flex:none;box-shadow:0 0 18px rgba(177,50,41,.55)}
-.sheet{background:#251615}
+.chip.ac{color:#ff8a4c}
+.bar>i{background:linear-gradient(90deg,#8e1218,#d0241c 55%,#e8702a)}
+.avatar{width:60px;height:60px;border-radius:50%;border:2px solid #fff;object-fit:cover;flex:none;box-shadow:0 0 18px rgba(208,36,28,.6)}
+.sheet{background:#151212}
 .toast{background:var(--ac);color:#fff}
-nav{background:rgba(21,7,7,.85)}
-main>.row small,main>small,main>.row .sp>small,h1{text-shadow:0 1px 4px rgba(21,7,7,.9),0 0 2px rgba(21,7,7,.8)}
-main>.row small,main>.row .sp>small{color:#efdbcd}
+nav{background:rgba(11,9,9,.86)}
+main>.row small,main>small,main>.row .sp>small,h1{text-shadow:0 1px 4px rgba(0,0,0,.95),0 0 2px rgba(0,0,0,.9)}
+main>.row small,main>.row .sp>small{color:#f5f2f1}
 </style>
 </head>
 <body>
