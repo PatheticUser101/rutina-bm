@@ -7,7 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Rutina BM">
-<meta name="theme-color" content="#0a0706">
+<meta name="theme-color" content="#150707">
 <title>Rutina BM</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
@@ -160,23 +160,33 @@ details.card summary{font-size:15px}
 details.card p,details.card li{font-size:14px}
 
 
-/* ---- Paleta "Gon": negro cálido, rojo carmesí, brillo naranja, verde ---- */
-:root{--bg:#0a0706;--card:rgba(23,15,14,.86);--card2:#291e1d;--line:#4e2120;--tx:#f3e6df;--mu:#b39088;--ac:#d01f26;--acs:rgba(208,31,38,.2);--ok:#4f9a45;--oks:rgba(79,154,69,.18);--warn:#f0a35e;--warns:rgba(240,120,40,.14);--bad:#d01f26;--on:#fff}
-@media (prefers-color-scheme: light){:root{--bg:#0a0706;--card:rgba(23,15,14,.86);--card2:#291e1d;--line:#4e2120;--tx:#f3e6df;--mu:#b39088;--ac:#d01f26;--acs:rgba(208,31,38,.2);--ok:#4f9a45;--oks:rgba(79,154,69,.18);--warn:#f0a35e;--warns:rgba(240,120,40,.14);--bad:#d01f26;--on:#fff}}
-html{color-scheme:dark;background:#0a0706}
-body{background-color:#0a0706;background-image:radial-gradient(60% 40% at 15% 8%,rgba(208,31,38,.28),transparent 70%),radial-gradient(45% 35% at 90% 35%,rgba(240,120,40,.14),transparent 70%),radial-gradient(70% 50% at 50% 105%,rgba(110,29,25,.35),transparent 70%),linear-gradient(180deg,#140d0c,#0a0706);background-attachment:fixed;background-repeat:no-repeat}
-.card,.ex,.week div{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+/* ---- Paleta "rosa ceniza y sangre" (foto del usuario) ---- */
+:root{--bg:#150707;--card:rgba(37,22,21,.84);--card2:#342927;--line:rgba(176,80,72,.35);--tx:#efdbcd;--mu:#c9948c;--ac:#b13229;--acs:rgba(190,108,100,.22);--ok:#ddada3;--oks:rgba(221,173,163,.16);--warn:#e8a07a;--warns:rgba(190,108,100,.16);--bad:#b13229;--on:#fff}
+@media (prefers-color-scheme: light){:root{--bg:#150707;--card:rgba(37,22,21,.84);--card2:#342927;--line:rgba(176,80,72,.35);--tx:#efdbcd;--mu:#c9948c;--ac:#b13229;--acs:rgba(190,108,100,.22);--ok:#ddada3;--oks:rgba(221,173,163,.16);--warn:#e8a07a;--warns:rgba(190,108,100,.16);--bad:#b13229;--on:#fff}}
+html{color-scheme:dark;background:#150707}
+body{background-color:#150707;background-image:
+ radial-gradient(28% 18% at 85% 4%,rgba(239,219,205,.35),transparent 70%),
+ repeating-linear-gradient(115deg,rgba(21,7,7,0) 0 46px,rgba(21,7,7,.18) 46px 49px,rgba(21,7,7,0) 49px 120px),
+ radial-gradient(55% 35% at 70% 55%,rgba(177,50,41,.45),transparent 70%),
+ radial-gradient(40% 25% at 90% 75%,rgba(240,120,40,.18),transparent 70%),
+ linear-gradient(165deg,#a87a73 0%,#6e5452 26%,#523e3d 48%,#251615 72%,#150707 100%);
+ background-attachment:fixed;background-repeat:no-repeat}
+.card,.ex,.week div{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.week div{background:rgba(37,22,21,.7)}
 .week .td{background:var(--ac);border-color:var(--ac);color:#fff}.week .td b{color:#fff}
-.week .tr{border-color:#7d4a44}
+.week .tr{border-color:#be6c64}
 .week .dn b::after{color:var(--ok)}
-.set.done .chk{background:var(--ok);border-color:var(--ok);color:#fff}
-.ex.alldone{border-color:var(--ok)}
+.set.done .chk{background:#be6c64;border-color:#be6c64;color:#fff}
+.ex.alldone{border-color:#be6c64}
 .rec b,.goal{color:var(--tx)}
-.chip.ac{color:#ff8a8e}
-.bar>i{background:linear-gradient(90deg,#8e1218,#d01f26 60%,#f0783c)}
-.avatar{width:60px;height:60px;border-radius:50%;border:2px solid var(--ac);object-fit:cover;flex:none;box-shadow:0 0 18px rgba(208,31,38,.45)}
-.sheet{background:#140d0c}
+.chip.ac{color:#ddada3}
+.bar>i{background:linear-gradient(90deg,#703230,#b13229 55%,#be6c64)}
+.avatar{width:60px;height:60px;border-radius:50%;border:2px solid #ddada3;object-fit:cover;flex:none;box-shadow:0 0 18px rgba(177,50,41,.55)}
+.sheet{background:#251615}
 .toast{background:var(--ac);color:#fff}
+nav{background:rgba(21,7,7,.85)}
+main>.row small,main>small,main>.row .sp>small,h1{text-shadow:0 1px 4px rgba(21,7,7,.9),0 0 2px rgba(21,7,7,.8)}
+main>.row small,main>.row .sp>small{color:#efdbcd}
 </style>
 </head>
 <body>
